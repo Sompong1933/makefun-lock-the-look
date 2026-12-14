@@ -1,13 +1,13 @@
 // Lock the Character, Lock the Look — make.fun entry
 // Writes one reusable AI video formula (<=1000 chars) to
 // $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
-// Node 22, no dependencies. Deterministic: same bytes on every run.
+// Node 22+, no dependencies. Deterministic: same bytes every run.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// One original character (Pip) with fixed identity anchors, then numbered
-// steps a first-time creator can run end to end: reference sheet, shot
-// prompt template, continuity, sound/lip-sync, QC/export, troubleshooting.
+// Original character Pip with verbatim identity anchors, then numbered
+// steps another creator can run end to end: reference sheet, shot
+// template, continuity, voice/lip-sync, QC/export, troubleshooting.
 const FORMULA = [
   "PIPLOCK Pip,9,3.5heads: round face,huge teal eyes,gap tooth,copper bob+2 mint clips,mustard hoodie,red scarf,navy shorts,sneakers; E8752A/1FA8A0/F2B705/243B6B.",
   "1 REF front/3-4/profile/back,6 expr,4 poses,hands,flat light,plain bg; 3 heroes. LoRA/adapter 20-30 captioned stills,w.8; else pin refs/shot.",
